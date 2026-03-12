@@ -1,0 +1,35 @@
+.laptipi {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.bibi {
+    font-size: 60px;
+     margin: 0 auto;
+}
+
+.ay {
+    display: flex;
+     justify-content: space-between;
+}
+
+.devochka-yusufrrr {
+    background-color: red;
+    width: 558px;
+    height: 452px;
+     margin: 0 auto;
+}   
+
+.miau {
+    font-size: 100px;
+     color: white;
+     display: flex;
+     justify-content: center;
+}
+
+.lol-i-pop {
+    background-color: red;
+    width: 558px;
+    height: 452px;
+     margin: 0 auto;
+}
